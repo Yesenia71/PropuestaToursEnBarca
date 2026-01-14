@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+body { font-family: 'Montserrat', sans-serif; overflow-x: hidden; }
+h1, h2, .font-serif { font-family: 'Playfair Display', serif; }
+
+.hero-gradient {
+    background: url('/assets/img/img1.png') center/cover no-repeat;
+}
+.hero-title {
+  color: #1A3A8A;
+}
+
+.hero-highlight {
+  color: #1A3A8A; /* azul claro */
+}
+
+.hero-text {
+  color: #1A3A8A;
+}
+
+.hero-button {
+  background-color: #ff7e5f;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.hero-button:hover {
+  transform: scale(1.05);
+}
+/* Contenedor del Carrusel Mejorado */
+.carousel-track {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    gap: 20px;
+}
+
+.carousel-item {
+    flex: 0 0 100%; /* Por defecto móvil: 1 item */
+    border-radius: 20px;
+    overflow: hidden;
+    height: 300px;
+}
+
+@media (min-width: 768px) {
+    .carousel-item {
+        flex: 0 0 calc(33.333% - 14px); /* Desktop: 3 items */
+        height: 350px;
+    }
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.95);
+    transition: all 0.3s ease;
+    max-width: 400px; /* Evita que se estire en PC */
+    margin: 0 auto;
+}
+
+.details-panel {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out;
+}
+
+.details-panel.open { max-height: 500px; }
+
+.btn-facebook { background-color: #1877F2; }
+.btn-instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+.btn-whatsapp { background-color: #25D366; }
+
+/* Botones flotantes */
+.social-float {
+    position: fixed;
+    right: 15px;
+    bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 100;
+}

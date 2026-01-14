@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mar de Sueños - Tours en Cadaqués</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-blue-50">
+
+    <!-- Social Floating Bar -->
+    <div class="social-float">
+        <a href="#" class="w-12 h-12 rounded-full flex items-center justify-center text-white shadow-lg btn-whatsapp transition-transform hover:scale-110"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="w-12 h-12 rounded-full flex items-center justify-center text-white shadow-lg btn-instagram transition-transform hover:scale-110"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="w-12 h-12 rounded-full flex items-center justify-center text-white shadow-lg btn-facebook transition-transform hover:scale-110"><i class="fab fa-facebook-f"></i></a>
+    </div>
+
+    <!-- Header / Navbar -->
+    <nav class="fixed w-full z-[60] bg-white/90 backdrop-blur-md border-b border-blue-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 h-16 md:h-20 flex justify-between items-center">
+            <div class="flex items-center gap-2 cursor-pointer" onclick="location.reload()">
+                <div class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center text-white">
+                    <i class="fas fa-anchor"></i>
+                </div>
+                <span class="text-xl md:text-2xl font-extrabold text-blue-900 italic">MAR DE SUEÑOS</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#tours" class="text-blue-900 font-semibold hover:text-blue-600">Travesías</a>
+                <a href="#carouselTrack" class="text-blue-900 font-semibold hover:text-blue-600">Galería</a>
+                <a href="#nosotros" class="text-blue-900 font-semibold hover:text-blue-600">Nosotros</a>
+                <div class="flex gap-3">
+                    <a href="#" class="text-blue-900 hover:text-blue-600 text-xl"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-blue-900 hover:text-blue-600 text-xl"><i class="fab fa-facebook"></i></a>
+                </div>
+                <a href="#" class="px-6 py-2 bg-blue-600 text-white rounded-full font-bold shadow-lg hover:bg-blue-700 transition-all">Reservar</a>
+            </div>
+
+            <button onclick="document.getElementById('mobile-drawer').classList.toggle('translate-x-0')" class="md:hidden text-2xl text-blue-900">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="fixed inset-y-0 right-0 w-64 bg-white z-[100] transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl md:hidden flex flex-col p-6">
+        <button onclick="document.getElementById('mobile-drawer').classList.toggle('translate-x-0')" class="self-end text-2xl mb-10"><i class="fas fa-times"></i></button>
+        <div class="flex flex-col gap-6 text-xl font-bold text-blue-900">
+            <a href="#tours">Travesías</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#carouselTrack">Galería</a>
+            <div class="flex gap-4 pt-4">
+                <i class="fab fa-facebook text-2xl"></i>
+                <i class="fab fa-instagram text-2xl"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <!-- Hero Section --> 
+    <header class="hero-gradient min-h-screen flex items-center justify-center pt-20 px-4">
+    <div class="max-w-4xl text-center bg-white/10 backdrop-blur-sm p-8 md:p-14 rounded-[3rem] border border-white/20 shadow-2xl">
+        
+        <h1 class="hero-title text-4xl md:text-7xl font-bold mb-6 leading-tight">
+        Tu refugio en el <span class="hero-highlight">azul</span>
+        </h1>
+
+        <p class="hero-text text-lg md:text-2xl mb-10 max-w-2xl mx-auto">
+        Experiencias boutique en barco por la bahía de Cadaqués.
+        Siente el viento, vive el sueño.
+        </p>
+
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="#tours" class="hero-button px-10 py-4 rounded-full text-lg font-bold transition-all">
+            VER EXPERIENCIAS
+        </a>
+        </div>
+
+    </div>
+    </header>
+
+    <!-- Sección de Travesías -->
+    <section id="tours" class="py-24 md:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-6xl font-black text-slate-900 mb-6 uppercase tracking-tighter italic">Elige tu Travesía</h2>
+                <p class="text-slate-500 text-lg md:text-xl max-w-2xl mx-auto">Diseñamos cada salida para que sea un recuerdo imborrable del Mediterráneo.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Tour 1 -->
+                <div class="glass-card rounded-[2.5rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.05)] border border-slate-100 flex flex-col">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="Sunset Cava">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-4 py-1 rounded-full text-blue-900 font-black">45€</div>
+                    </div>
+                    <div class="p-8 flex-grow text-center lg:text-left">
+                        <h3 class="text-2xl font-black text-slate-900 mb-2 uppercase tracking-tighter">Sunset & Cava</h3>
+                        <p class="text-slate-500 mb-8 italic">Atardeceres que parecen pintados por Dalí.</p>
+                        <button onclick="toggleInfo('info1')" class="w-full py-4 bg-slate-100 text-slate-900 font-bold rounded-2xl hover:bg-blue-600 hover:text-white transition-all">MÁS DETALLES</button>
+                        <div id="info1" class="details-panel text-slate-500 text-sm">
+                            <ul class="mt-6 space-y-3 pt-6 border-t border-slate-100 text-left">
+                                <li><i class="fas fa-check text-blue-600 mr-2"></i> Copa de Cava de bienvenida.</li>
+                                <li><i class="fas fa-check text-blue-600 mr-2"></i> Música ambiente seleccionada.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tour 2 -->
+                <div class="glass-card rounded-[2.5rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.05)] border border-slate-100 flex flex-col">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="Explora el Cap">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-4 py-1 rounded-full text-blue-900 font-black">89€</div>
+                    </div>
+                    <div class="p-8 flex-grow text-center lg:text-left">
+                        <h3 class="text-2xl font-black text-slate-900 mb-2 uppercase tracking-tighter">Explora el Cap</h3>
+                        <p class="text-slate-500 mb-8 italic">Snorkel y saltos en aguas color turquesa.</p>
+                        <button onclick="toggleInfo('info2')" class="w-full py-4 bg-slate-100 text-slate-900 font-bold rounded-2xl hover:bg-blue-600 hover:text-white transition-all">MÁS DETALLES</button>
+                        <div id="info2" class="details-panel text-slate-500 text-sm">
+                            <ul class="mt-6 space-y-3 pt-6 border-t border-slate-100 text-left">
+                                <li><i class="fas fa-check text-blue-600 mr-2"></i> Equipo de snorkel premium.</li>
+                                <li><i class="fas fa-check text-blue-600 mr-2"></i> Fruta fresca incluida.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tour 3 -->
+                <div class="glass-card rounded-[2.5rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.05)] border border-slate-100 flex flex-col">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="Barco Privado">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-4 py-1 rounded-full text-blue-900 font-black">Desde 450€</div>
+                    </div>
+                    <div class="p-8 flex-grow text-center lg:text-left">
+                        <h3 class="text-2xl font-black text-slate-900 mb-2 uppercase tracking-tighter">Barco Privado</h3>
+                        <p class="text-slate-500 mb-8 italic">Exclusividad absoluta para grupos y familias.</p>
+                        <button onclick="toggleInfo('info3')" class="w-full py-4 bg-slate-100 text-slate-900 font-bold rounded-2xl hover:bg-blue-600 hover:text-white transition-all">MÁS DETALLES</button>
+                        <div id="info3" class="details-panel text-slate-500 text-sm">
+                            <ul class="mt-6 space-y-3 pt-6 border-t border-slate-100 text-left">
+                                <li><i class="fas fa-check text-blue-600 mr-2"></i> Ruta y horario a tu medida.</li>
+                                <li><i class="fas fa-check text-blue-600 mr-2"></i> Privacidad total (hasta 8 pax).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrusel Mejorado (Adaptativo) -->
+    <section class="py-16 bg-blue-900 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 mb-10 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Momentos en Alta Mar</h2>
+            <p class="text-blue-200">Capturas reales de nuestros pasajeros.</p>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 relative">
+            <div class="overflow-hidden rounded-[2rem]">
+                <div id="carouselTrack" class="carousel-track">
+                    <!-- Items -->
+                    <div class="carousel-item"><img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800" class="w-full h-full object-cover"></div>
+                    <div class="carousel-item"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800" class="w-full h-full object-cover"></div>
+                    <div class="carousel-item"><img src="https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=crop&w=800" class="w-full h-full object-cover"></div>
+                    <div class="carousel-item"><img src="https://images.unsplash.com/photo-1542708993627-b6e5bbae43c4?auto=format&fit=crop&w=800" class="w-full h-full object-cover"></div>
+                </div>
+            </div>
+            
+            <!-- Controles -->
+            <button onclick="moveCarousel(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 md:-translate-x-6 w-12 h-12 bg-white text-blue-900 rounded-full shadow-2xl flex items-center justify-center hover:bg-blue-50">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button onclick="moveCarousel(1)" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 md:translate-x-6 w-12 h-12 bg-white text-blue-900 rounded-full shadow-2xl flex items-center justify-center hover:bg-blue-50">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Ubicación  -->
+    <section class="py-24 bg-white px-6">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 items-center">
+            <div class="lg:w-1/3 text-center lg:text-left">
+                <h2 class="text-4xl font-black text-slate-900 mb-6 uppercase tracking-tighter italic">Punto de Embarque</h2>
+                <p class="text-slate-500 mb-10 text-lg leading-relaxed">Nuestra base está en la Platja Gran de Cadaqués. Te esperamos en el punto indicado para zarpar hacia el paraíso.</p>
+                <div class="space-y-6 inline-block text-left">
+                    <div class="flex items-center gap-4 group">
+                        <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all shadow-sm"><i class="fas fa-map-marker-alt"></i></div>
+                        <span class="font-bold text-slate-700">Platja Gran, Cadaqués</span>
+                    </div>
+                    <div class="flex items-center gap-4 group">
+                        <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all shadow-sm"><i class="fas fa-phone-alt"></i></div>
+                        <span class="font-bold text-slate-700">+34 600 000 000</span>
+                    </div>
+                </div>
+            </div>
+            <!-- El iframe ahora usa una URL de inserción válida -->
+            <div class="lg:w-2/3 w-full h-[450px] rounded-[3rem] overflow-hidden shadow-2xl border-[12px] border-slate-50 map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=PEGA_AQUI_EL_CODIGO_DE_GOOGLE"
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white py-16 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-center md:text-left">
+                <div class="text-2xl font-bold italic mb-4">MAR DE SUEÑOS</div>
+                <p class="text-blue-300 max-w-xs">Navegando historias en el Mediterráneo desde Cadaqués.</p>
+            </div>
+            
+            <div class="flex gap-6">
+                <a href="#" class="text-3xl hover:text-blue-400 transition-colors"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-3xl hover:text-blue-400 transition-colors"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-3xl hover:text-green-400 transition-colors"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="text-center md:text-right">
+                <p class="text-sm text-blue-400 mb-2">Reserva ya tu experiencia</p>
+                <a href="mailto:hola@mardesueños.com" class="text-lg font-bold underline">hola@mardesueños.com</a>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-white/10 text-xs text-blue-300/40">
+            &copy; 2024 Mar de Sueños Boat Tours. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
